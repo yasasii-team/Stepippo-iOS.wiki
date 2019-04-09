@@ -1,1 +1,1 @@
-何これ
+[やさしい会 - Slack](https://join.slack.com/t/yasasii/shared_invite/enQtNTU1NjU4MDcxNzY0LWE4MDUzZTMwMjgyNjYwYWNmYTE1OWVlNDU3MTljZGZlNDkzZmUzMGYxNmY2N2M4Y2QzODIwZjlmYjg1ODFjMDI)
