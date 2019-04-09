@@ -1,3 +1,1 @@
-Welcome to the Stepippo-iOS wiki!
-
-test....
+[GitHubの主な機能・用途について](https://github.com/yasasii-team/Stepippo-iOS/wiki/GitHub%E3%81%AE%E4%B8%BB%E3%81%AA%E6%A9%9F%E8%83%BD%E3%83%BB%E7%94%A8%E9%80%94%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
