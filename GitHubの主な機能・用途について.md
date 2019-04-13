@@ -83,3 +83,9 @@ https://qiita.com/nnahito/items/565f8755e70c51532459
 ▼GitHub - Pull Requestのマージ方法について
 
 https://www.agent-grow.com/self20percent/2019/01/21/github-pull-request-marge-3-type/
+
+--
+
+▼GitHub Flow（使用するブランチや一連の流れ）
+
+https://gist.github.com/Gab-km/3705015
